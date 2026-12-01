@@ -1,0 +1,962 @@
+[
+ {
+   "passage_id": "GSAT-115-3",
+   "text": "Are you feeling a little guilty about your daily mid-afternoon snooze? Well, you don’t need to.\nTaking a nap in the middle of the day is by no means 21 . In fact, you are giving your brain and your\nbody some time to recharge and turn up refreshed.\nResearch has shown that napping is linked with brain size and 22 ; specifically, it can boost our\ncognition and memory. In our early 20s, our brain starts shrinking, which gradually slows cognition and\nincreases dementia 23 in later life. The brain size of habitual nappers, however, is found to be better\npreserved. This suggests that napping may significantly 24 age-related brain shrinkage, and thus\nlower the possibility of developing dementia. Neurologists also confirm that naps can enhance memory\nand learning. For students cramming for college exams, napping will help 25 acquired knowledge\nand learned skills.\nUnderstanding how to perfect your nap is vital for reaping its benefits. To begin with, you need\nto find out the ideal length of a nap. Some studies recommend napping for 20 to 40 minutes, while others\n 26 shorter naps, such as 15 to 20 minutes. The best nap length, however, may 27 a person’s\nphysical condition and fatigue level. For some people, even a five-minute nap can bring about surprisingly\n 28 benefits.\nFurthermore, the environment where naps are taken also plays an important role. A dark space with\nlittle distraction is ideal for napping. So, find yourself a quiet place with 29 light or with blackout\ncurtains. If you can’t find a dark room, consider wearing a sleep mask. You can also add some soothing\nnature sounds to create a relaxing 30 , which can make your naps more effective.\n\n(A) retain (B) depend on (C) atmosphere (D) delay (E) unproductive\n(F) risk (G) function (H) minimal (I) dramatic (J) point to",
+   "question_id": 21,
+   "correct_answer": "E"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 22,
+   "correct_answer": "G"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 23,
+   "correct_answer": "F"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 24,
+   "correct_answer": "D"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 25,
+   "correct_answer": "A"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 26,
+   "correct_answer": "J"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 27,
+   "correct_answer": "B"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 28,
+   "correct_answer": "I"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 29,
+   "correct_answer": "H"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 30,
+   "correct_answer": "C"
+ },
+ {
+   "passage_id": "GSAT-114-3",
+   "text": "The Notre-Dame de Paris is one of the most famous cathedrals in Europe. Located at the heart of Paris,\nthis medieval cathedral is 21 for its intricate architecture, stunning stained glass windows, and, above\nall, its bells.\nMounted in the two tall towers of the cathedral, Notre-Dame’s bells have been ringing for over 800\nyears. In fact, there is documented 22 to the ringing of bells even before the cathedral’s construction\nwas completed, dating as far back as the 12th century. The 10 bells vary in size, each 23 a name. The\nlargest one, named “Emmanuel,” weighs over 13 tons. It is the only one of the whole group that 24 the\nFrench Revolution, while the rest were melted down for weapons. The melted bells were recast in the late\n19th century. But due to their poor acoustic quality, all of the bells were replaced in 2013—except for\nEmmanuel, which 25 its renowned, excellent sound. This particular bell, ringing in F sharp, is\nconsidered one of the most harmonically beautiful in Europe.\nOver centuries, the bells have become a 26 part of life in Paris, where they are known as “the\ncathedral’s voice.” They have been used to mark the hours of the day, to call the 27 to prayer, and to\nsignal emergency situations such as fires and invasions. They have also rung in times of 28 and of\nmourning, announcing such events as royal weddings and coronations of kings, as well as funerals of heads\nof state.\nHowever, after the devastating fire that damaged the cathedral in 2019, the bells fell 29 . The\nbuilding went through a complex and time-consuming process of 30 , and the famous monument was\nfinally reopened on December 8, 2024. The sounds of Notre-Dame bells once again filled the air in Paris,\nand will be heard for generations to come.\n(A) reference (B) bearing (C) familiar (D) retained (E) faithful\n(F) survived (G) celebration (H) restoration ( I ) noted (J) silent",
+   "question_id": 21,
+   "correct_answer": "I"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 22,
+   "correct_answer": "A"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 23,
+   "correct_answer": "B"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 24,
+   "correct_answer": "F"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 25,
+   "correct_answer": "D"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 26,
+   "correct_answer": "C"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 27,
+   "correct_answer": "E"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 28,
+   "correct_answer": "G"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 29,
+   "correct_answer": "J"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 30,
+   "correct_answer": "H"
+ },
+ {
+   "passage_id": "GSAT-113-3",
+   "text": "On a hilltop overlooking the 2011-tsunami hit Otsuchi Town in northeastern Japan, there is a white\nphone booth standing all alone in the wind. The lonely “wind phone” serves to connect family members to\ntheir 21 loved ones who died in the tsunami that claimed 18,000 lives. People come to speak to those\nthey have lost, to say the words they never got to say on that 22 day.\nThe idea for the wind phone was first 23 by a Japanese garden designer named Itaru Sasaki,\nwho was grieving over the death of his cousin in 2010, before the tsunami. Feeling that he needed a private\nspace to help him navigate through the 24 , Sasaki positioned a booth where he could “speak” to the\ndead relative. The booth he built 25 only an old dial phone with a disconnected phone line. When he\nstepped into the booth, he could pick up the phone to call his cousin, telling him how he was, and how he\nmissed him. Sasaki stated in an interview: “Because my thoughts couldn’t be 26 through a regular\nphone line, I wanted them to be carried on the wind.” Hence, the wind phone allows Sasaki to create a oneway conversation with deep, soulful personal meaning, and renders the grieving process more 27 for\nhim.\nSasaki opened his wind phone to the public in 2011, after the devastating tsunami. News about the\nphone gradually spread, and the booth has become a 28 between the living and the dead. Phones\nresembling the wind phone have since been built around the world. Some were even set up to allow people\nto call their loved ones lost in the COVID-19 pandemic.\nGrieving is a natural 29 for coping with loss of a loved one, and people grieve in various ways.\nFor those who speak into the wind phone, 30 is always there: They believe that their messages will—\nthrough some unknown way—reach the deceased.\n(A) passed on (B) bridge (C) sorrow (D) hope (E) departed\n(F) mechanism (G) housed (H) manageable (I) fateful (J) brought forth",
+   "question_id": 21,
+   "correct_answer": "E"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 22,
+   "correct_answer": "I"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 23,
+   "correct_answer": "J"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 24,
+   "correct_answer": "C"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 25,
+   "correct_answer": "G"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 26,
+   "correct_answer": "A"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 27,
+   "correct_answer": "H"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 28,
+   "correct_answer": "B"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 29,
+   "correct_answer": "F"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 30,
+   "correct_answer": "D"
+ },
+ {
+   "passage_id": "GSAT-112-3",
+   "text": "Water makes up more than half of our body weight. To sustain this amount of fluid in our bodies, plain\nwater is considered our best choice, for it contains no sugar and no calories. Yet, is water always the\nhealthiest drink we can 21 ? Well, it depends on who and where we are, and what we’re doing.\nObviously, a physically 22 person with an outdoor job under the sun will need to drink more\nfluid than a desk-bound person who lives and works in an air-conditioned place. But there’s more to it than\nthat. When a person sweats, he loses water and salt, so he needs to replace both. Replacing lost fluid with\njust plain water means the body has too much water and not enough salt. To 23 things out, the body\nwill get rid of water by producing urine. For this reason, milk can actually be more 24 than drinking\nwater. Milk naturally contains salt and lactose, a sugar which the human body needs in small amounts to\nhelp stimulate water 25 . Coconut water, which contains salt and carbohydrates, is also more\nfunctional than water at restoring and maintaining a normal fluid 26 after exercise.\nFor the average person, however, water remains a very good 27 for keeping hydrated—if you\nknow how to drink it. The secret is: Never wait until the body is telling you you’re thirsty, since there must\nalready have been significant changes in your body for it to eventually 28 your consciousness. At\nthat point, it might be well past the best moment to take in fluid. Also, drinking a lot of liquid in one go can\ncause more water to 29 the body quickly and come out as urine. To 30 this, you need to drink\nwater throughout the day to maintain your hydration levels.\n(A) absorption (B) active (C) alert (D) combat (E) option\n(F) effective (G) even (H) status (I) pass through (J) reach for",
+   "question_id": 21,
+   "correct_answer": "J"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 22,
+   "correct_answer": "B"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 23,
+   "correct_answer": "G"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 24,
+   "correct_answer": "F"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 25,
+   "correct_answer": "A"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 26,
+   "correct_answer": "H"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 27,
+   "correct_answer": "E"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 28,
+   "correct_answer": "C"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 29,
+   "correct_answer": "I"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 30,
+   "correct_answer": "D"
+ },
+ {
+   "passage_id": "GSAT-111-3",
+   "text": "A stunt person is a man or a woman who performs dangerous acts, usually in the television or movie\nindustry. In this line of work, the person is paid to do daring actions that are deemed too 21 for the\nregular actor to perform, including jumping from heights, crashing cars, or fighting with weapons.\nStunt work emerged out of 22 over time. In the early days of the film industry, actors\nthemselves shot acrobatic acts and dangerous scenes, until they began to get injured. There were, however,\nno 23 crew members to perform impressive stunts at that time. If something dangerous needed to be\ndone for a scene, the producers would hire anyone crazy or desperate enough to do it. These people were\nnot trained to perform stunts, so they often 24 things for the first time during the actual shooting.\nThey had to learn from their own mistakes, which 25 some their lives, and almost all suffered light\nor severe injuries.\nBeginning around 1910, audiences developed a taste for serial action movies, which 26 the use\nof dedicated stunt people to perform in dangerous scenes. Such demand increased with the rise of western\nmovies, and many cowboys with masterful skills on horseback found a new 27 as a stunt person.\nTom Mix and Yakima Canutt were among the most famous. The 1960s and ’70s 28 the development\nof most modern stunt technology, like air rams and bullet squibs. That technology has continued to evolve\ninto the present.\nToday, CGI (computer generated imagery) is widely used in filmmaking, and it is now 29 to\ncreate very lifelike scenes without using real stunt people. However, CGI has difficulties of its own, and\nthere will always be a demand for the realism and thrilling 30 of an actual stunt. So the stunt industry\nis probably in no immediate danger of dying off.\n(A) possible (B) sensation (C) risky (D) cost (E) witnessed\n(F) professional (G) called for (H) tried out ( I ) necessity (J) career ",
+   "question_id": 21,
+   "correct_answer": "C"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 22,
+   "correct_answer": "I"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 23,
+   "correct_answer": "F"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 24,
+   "correct_answer": "H"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 25,
+   "correct_answer": "D"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 26,
+   "correct_answer": "G"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 27,
+   "correct_answer": "J"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 28,
+   "correct_answer": "E"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 29,
+   "correct_answer": "A"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 30,
+   "correct_answer": "B"
+ },
+ {
+   "passage_id": "GSAT-110-3",
+   "text": "If you cannot find ways to fit exercise into your busy daily schedule, don’t worry! Exercise doesn’t\nalways have to be laborious. Research shows that 31 amounts of exercise—even just 15 minutes a\nday—helps ease depression, enhance self-image, relieve stress, and much more. That’s right. Doing\nexercise makes you happy, and you don’t have to be a fitness 32 to do it. What you need to do is to\nmake “start slow and have fun” a motto to 33 . Then you’ll be well on your way to using physical\nactivity as a tool to make you feel better every day.\nThe “no pain, no gain” view of exercise is now considered old-fashioned. In fact, 34 health\nstudies prove that exercise doesn’t have to hurt to be effective. You might 35 that if working out\ndoesn’t give you pain, it isn’t working. According to fitness trainers, physically 36 exercises may\nmake you breathe heavily and your muscles may ache temporarily, but exercise should not be painful. In\nfact, if it is, it may 37 an injury or muscle strain. Many great forms of exercise—like walking,\nswimming, or gentle stretching—get results without the 38 or discomfort some people associate with\nexercise.\nFor the sake of your health, it is time to make regular exercise a part of your life. Keep in mind that\neven short periods of low-impact exercise serve as a powerful 39 to improve your health. So, no\nmatter how busy you are, try to 40 for exercise every day, like a 15-minute walk with your dog. Your\nbody will thank you in many ways.\n(A) means (B) soreness (C) point to (D) argue (E) demanding\n(F) abide by (G) fanatic (H) current (I) make time (J) modest",
+   "question_id": 31,
+   "correct_answer": "J"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 32,
+   "correct_answer": "G"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 33,
+   "correct_answer": "F"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 34,
+   "correct_answer": "H"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 35,
+   "correct_answer": "D"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 36,
+   "correct_answer": "E"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 37,
+   "correct_answer": "C"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 38,
+   "correct_answer": "B"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 39,
+   "correct_answer": "A"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 40,
+   "correct_answer": "I"
+ },
+ {
+   "passage_id": "GSAT-109-3",
+   "text": "Dimples are small folds or indentations on the cheeks of one’s face. Generally, they appear on both\ncheeks; a single dimple on one cheek is a relatively 31 phenomenon. Some cultures are found to show\npreference for dimples on one’s cheeks, as the feature is claimed to be a sign of 32 .\nThough often associated with beauty, most dimples are actually a genetic 33 caused by\nshortened facial muscles. When a person smiles, the shorter-than-normal muscle pulls up the facial skin,\nwhich in turn creates a small indentation—or dimple—in the skin. Such dimples tend to occur in families,\nand are assumed to be an inherited feature. In fact, some researchers believe that the 34 of dimples\nfrom parents to children takes only one gene. If neither of the parents has dimple genes, their children will\nnot 35 the trait.\nNot all dimples are formed by a genetic defect, though; some may appear due to the 36 of\nexcessive fat on the face. Such dimples are not a permanent trait, for they vanish when the excessive fat\ngoes away. Many babies, for example, have dimples on their 37 cheeks. As they grow older and lose\ntheir baby fat, the dimples may 38 with time.\nFor those people who were born without 39 dimples, various methods can be applied to\nsuccessfully create them. These methods 40 from a simple step like makeup to a drastic one like\nsurgery. It all depends on whether you think it is worth the effort.\n(A) flaw (B) exhibit (C) chubby (D) attractiveness (E) fade\n(F) rare (G) range (H) transfer ( I) natural (J) presence",
+   "question_id": 31,
+   "correct_answer": "F"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 32,
+   "correct_answer": "D"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 33,
+   "correct_answer": "A"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 34,
+   "correct_answer": "H"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 35,
+   "correct_answer": "B"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 36,
+   "correct_answer": "J"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 37,
+   "correct_answer": "C"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 38,
+   "correct_answer": "E"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 39,
+   "correct_answer": "I"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 40,
+   "correct_answer": "G"
+ },
+ {
+   "passage_id": "GSAT-108-3",
+   "text": "My father started to suffer from memory loss right after his marriage. Or so my mother told us. She said\nthey were married on May 26, while my dad’s memory told him it was June 25. This often 31 their\nanniversary celebration, for his rose bouquet always came one month late. Mom seldom asked Dad to go\nshopping in the traditional market for her. But whenever Dad 32 on going, she made sure that he\nbrought a shopping list. Dad certainly had the list 33 when he left for the market, but he would\nsomehow forget it, and then would find it again only after he returned home. Of course, the 34 that\nhe made were based mainly on his memory of the list. Unfortunately, the items were usually different from\nMom’s 35 .\nMy father’s poor memory gave him certain advantages, though. For instance, he was 36 with\nmany secrets in my family and our community. Because of his poor memory, he had the 37 of hearing\neveryone’s private matters. The reason was 38 : Dad would not remember any of it, we thought. As\nfor our neighbors, they liked to invite my father to dinner so that they could tell him stories about their\nchildren, parents, friends, and pets. They also believed the secrets in their families would never be 39 .\nThey were quite right, for my father cared 40 about who did what to whom. But there is one thing he\nwould never forget: showing up for dinner on time.\n(A) little (B) purchases (C) trusted (D) requests (E) insisted\n(F) ready (G) ruined (H) privilege ( I ) revealed (J) obvious",
+   "question_id": 31,
+   "correct_answer": "G"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 32,
+   "correct_answer": "E"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 33,
+   "correct_answer": "F"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 34,
+   "correct_answer": "B"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 35,
+   "correct_answer": "D"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 36,
+   "correct_answer": "C"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 37,
+   "correct_answer": "H"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 38,
+   "correct_answer": "J"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 39,
+   "correct_answer": "I"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 40,
+   "correct_answer": "A"
+ },
+ {
+   "passage_id": "GSAT-107-3",
+   "text": "Fortune cookies, commonly served after meals at Chinese restaurants in the U.S., are characterized by a\nfortune, which is written on a small piece of paper tucked inside the cookie. There are several 31 stories\nabout the origin of the fortune cookie. None of them, however, has been proven to be entirely true.\nOne of these stories 32 the cookie’s origin back to 13\nth\n- and 14th\n-century China, which was then\noccupied by the Mongols. According to the legend, notes of 33 plans for a revolution to overthrow\nthe Mongols were hidden in mooncakes that would ordinarily have been stuffed with sweet bean paste. The\nrevolution turned out to be 34 and eventually led to the formation of the Ming Dynasty. This story may\nsound highly credible, but there seems to be no solid evidence that it inspired the creation of the 35 we\nknow of today as fortune cookies.\nAnother 36 claims that David Jung, a Chinese immigrant living in Los Angeles, created the\nfortune cookie in 1918. Concerned about the poor people he saw wandering near his shop, he made cookies\nand passed them out free on the streets. Each cookie 37 a strip of paper inside with an inspirational\nBible quotation on it.\nHowever, the more generally accepted story is that the fortune cookie first 38 in either 1907 or\n1914 in San Francisco, created by a Japanese immigrant, Makoto Hagiwara. The fortune cookie was based\non a Japanese snack, but Hagiwara sweetened the recipe to appeal to American 39 . He enclosed thankyou notes in the cookies and served them to his guests with tea. Within a few years, Chinese restaurant\nowners in San Francisco had copied the recipe and 40 the thank-you notes with fortune notes. Such\nfortune cookies became common in Chinese restaurants in the U.S. after World War II.\n(A) account (B) appeared (C) competing (D) contained (E) replaced\n(F) secret (G) successful (H) tastes ( I ) traces (J) treats",
+   "question_id": 31,
+   "correct_answer": "C"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 32,
+   "correct_answer": "I"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 33,
+   "correct_answer": "F"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 34,
+   "correct_answer": "G"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 35,
+   "correct_answer": "J"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 36,
+   "correct_answer": "A"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 37,
+   "correct_answer": "D"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 38,
+   "correct_answer": "B"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 39,
+   "correct_answer": "H"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 40,
+   "correct_answer": "E"
+ },
+ {
+   "passage_id": "GSAT-106-3",
+   "text": "The widespread popularity of onions is not limited to modern-day kitchens. There is evidence of\nonions being used for culinary and medicinal purposes all over the ancient world. Nonetheless, no\nculture 31 onions quite as much as the ancient Egyptians. For them, the onion was not just food\nor medicine; it held significant 32 meaning. Onions were considered to be 33 of eternal life.\nThe circle-within-a-circle structure of an onion, for them, 34 the eternity of existence. According\nto certain documents, ancient Egyptians also used onions for medicinal purposes, but they likely would\nhave viewed the 35 power of the vegetable as magical, rather than medical.\nOnions are depicted in many paintings 36 inside pyramids and tombs that span the history of\nancient Egypt. They 37 as a funeral offering shown upon the altars of the gods. The dead were\nburied with onions and onion flowers on or around various 38 of their bodies. Mummies have also\nbeen found with onions and onion flowers 39 their pelvis, chest, ears, eyes, and feet.\nSome scholars theorize that onions may have been used for the dead because it was believed that\ntheir strong scent would 40 the dead to breathe again. Other researchers believe it was because\nonions were known for their special curative properties, which would be helpful in the afterlife.\n(A) reflected (B) parts (C) admired (D) functioned (E) prompt\n(F) decorating (G) spiritual (H) discovered (I) symbols (J) healing",
+   "question_id": 31,
+   "correct_answer": "C"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 32,
+   "correct_answer": "G"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 33,
+   "correct_answer": "I"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 34,
+   "correct_answer": "A"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 35,
+   "correct_answer": "J"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 36,
+   "correct_answer": "H"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 37,
+   "correct_answer": "D"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 38,
+   "correct_answer": "B"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 39,
+   "correct_answer": "F"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 40,
+   "correct_answer": "E"
+ },
+ {
+   "passage_id": "GSAT-105-3",
+   "text": "Are forests always created by nature? A man from rural India proves that this is not necessarily 31 .\nAbdul Kareem, who used to be an airline ticketing agent, has a great love for the woods. Though\nhe never went to college, he can talk about plants and trees like an expert. In 1977, he bought a piece\nof rocky wasteland with the 32 of growing trees on it. In the beginning, people thought he was\n 33 to waste his time and money on the land. But he simply 34 them and kept working on\nthe soil and planting trees there. The land was so 35 that it had to be watered several times a day.\nKareem had to fetch the water from a source that was a kilometer away. In the first two years, none of\nthe trees he planted 36 . However, in the third year, several young trees started growing. Greatly\n 37 by the result, Kareem planted more trees and his man-made forest began to take shape.\nKareem let his forest grow naturally, without using fertilizers or insecticides. He believed in the ability\nof nature to renew itself without the 38 of humans. That’s why he did not allow fallen leaves or twigs\nfrom the forest to be removed.\nAfter years of hard work, Kareem has not only realized his dream but also transformed a piece of\n 39 property into a beautiful forest. Today, his forest is home to 1,500 medicinal plants, 2,000 varieties\nof trees, rare birds, animals, and insects. Now, scientists from all over the world come to visit his 40 .\nThey hope to find the secret of his success.\n(A) deserted (B) interference (C) vision (D) crazy (E) creation\n(F) encouraged (G) ignored (H) survived (I) dry ( J ) true",
+   "question_id": 31,
+   "correct_answer": "J"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 32,
+   "correct_answer": "C"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 33,
+   "correct_answer": "D"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 34,
+   "correct_answer": "G"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 35,
+   "correct_answer": "I"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 36,
+   "correct_answer": "H"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 37,
+   "correct_answer": "F"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 38,
+   "correct_answer": "B"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 39,
+   "correct_answer": "A"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 40,
+   "correct_answer": "E"
+ },
+ {
+   "passage_id": "GSAT-104-3",
+   "text": "A paperclip, made of steel wire bent into a hooped shape, is an instrument used to hold sheets of\npaper together. This common 31 is a wonder of simplicity and function. But where did this simple,\ncheap, and indispensable invention come from?\nIn the late 19th century, the most common way to hold papers together was by using a pin. Although\nthe pin was an inexpensive tool and was easily 32 , it would leave holes in the paper. Later, as steel\nwire became more common, inventors began to notice its elastic feature. With this feature, it could be\nstretched and 33 various clip-like objects. In the years just prior to 1900, quite a few paperclip\ndesigns emerged. The name most frequently 34 the paperclip invention is Johan Vaaler, a\nNorwegian inventor. However, Vaaler’s clips were not the same as the paperclips currently in use.\nSpecifically, they did not have the interior loop we see today. The 35 looped design was invented\nby Gem Manufacturing Ltd. in England. This clip is therefore sometimes 36 the Gem clip.\nBecause of Vaaler, the paperclip played an important 37 role in Norway. During World War II,\nNorway was occupied by the Nazis. Norwegians were prohibited from wearing any 38 of their\nnational unity, such as buttons with the initials of their king. Thus, in 39 , they started wearing\npaperclips to show their solidarity. The reason for doing this was simple: Paperclips were a Norwegian\ninvention whose original function was to bind together. After the war, a giant paperclip statue was erected\nin Oslo to 40 Vaaler—even though his design was never actually manufactured.\n(A) familiar (B) honor (C) device (D) removable (E) known as\n(F) protest (G) symbol (H) twisted into ( I) associated with (J) historical",
+   "question_id": 31,
+   "correct_answer": "C"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 32,
+   "correct_answer": "D"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 33,
+   "correct_answer": "H"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 34,
+   "correct_answer": "I"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 35,
+   "correct_answer": "A"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 36,
+   "correct_answer": "E"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 37,
+   "correct_answer": "J"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 38,
+   "correct_answer": "G"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 39,
+   "correct_answer": "F"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 40,
+   "correct_answer": "B"
+ },
+ {
+   "passage_id": "GSAT-103-3",
+   "text": "In English-speaking cultures, the choice of first names for children can be prompted by many factors:\ntradition, religion, nature, culture, and fashion, to name just a few.\nCertain people like to give a name that has been handed down in the family to show 31 for or to\nremember a relative whom they love or admire. Some families have a tradition of 32 the father’s first\nname to the first born son. In other families, a surname is included in the selection of a child’s given name to\n 33 a family surname going. It may be the mother’s maiden name, for instance.\nFor a long time, 34 has also played an important role in naming children. Boys’ names such as\nJohn, Peter, and Thomas are chosen from the Bible. Girls’ names such as Faith, Patience, and Sophie\n(wisdom) are chosen because they symbolize Christian qualities. However, for people who are not\nnecessarily religious but are fond of nature, names 35 things of beauty are often favored. Flower and\nplant names like Heather, Rosemary, and Iris 36 this category.\nAnother factor that has had a great 37 on the choice of names is the spread of culture through the\nmedia. People may choose a name because they are strongly 38 a character in a book or a television\nseries; they may also adopt names of famous people or their favorite actors and actresses. Sometimes, people\npick foreign names for their children because those names are unusual and will thus make their children\nmore 39 and distinctive.\nFinally, some people just pick a name the sound of which they like, 40 of its meaning, its origins,\nor its popularity. However, even these people may look at the calendar to pick a lucky day when they make\ntheir choice.\n(A) drawn to (B) fall into (C) impact (D) involving (E) keep\n(F) passing down (G) regardless (H) religion ( I ) respect (J) unique ",
+   "question_id": 31,
+   "correct_answer": "I"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 32,
+   "correct_answer": "F"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 33,
+   "correct_answer": "E"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 34,
+   "correct_answer": "H"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 35,
+   "correct_answer": "D"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 36,
+   "correct_answer": "B"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 37,
+   "correct_answer": "C"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 38,
+   "correct_answer": "A"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 39,
+   "correct_answer": "J"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 40,
+   "correct_answer": "G"
+ },
+ {
+   "passage_id": "GSAT-102-3",
+   "text": "Often called “rainforests of the sea,” coral reefs provide a home for 25% of all species in the\nocean. They are stony structures full of dark hideaways where fish and sea animals can lay their\neggs and 31 from predators. Without these underwater “apartment houses,” there would be\nfewer fish in the ocean. Some species might even become 32 or disappear completely.\nThere are thousands of reefs in the world; 33 , however, they are now in serious danger.\nMore than one-third are in such bad shape that they could die within ten years. Many might not even\n34 that long! Scientists are working hard to find out what leads to this destruction. There are still\na lot of questions unanswered, but three main causes have been 35 .\nThe first cause is pollution on land. The pollutants run with rainwater into rivers and streams,\nwhich 36 the poisons into the ocean. Chemicals from the poisons kill reefs or make them\nweak, so they have less 37 to diseases.\nGlobal warming is another reason. Higher ocean temperatures kill the important food source for\nthe coral—the algae, the tiny greenish-gold water plants that live on coral. When the algae die, the\ncoral loses its color and it also dies 38 . This process, known as “coral bleaching,” has\nhappened more and more frequently in recent years.\nThe last factor contributing to the 39 of coral reefs is people. People sometimes crash\ninto reefs with their boats or drop anchors on them, breaking off large chunks of coral. Divers who\nwalk on reefs can also do serious damage. Moreover, some people even break coral off to collect for\n40 since it is so colorful and pretty.\nHow can we help the reefs? We need to learn more about them and work together to stop the\nactivities that may threaten their existence.\n(A) resistance (B) identified (C) last (D) escape (E) sadly\n(F) eventually (G) disappearance (H) souvenirs (I) endangered (J) carry",
+   "question_id": 31,
+   "correct_answer": "D"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 32,
+   "correct_answer": "I"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 33,
+   "correct_answer": "E"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 34,
+   "correct_answer": "C"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 35,
+   "correct_answer": "B"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 36,
+   "correct_answer": "J"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 37,
+   "correct_answer": "A"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 38,
+   "correct_answer": "F"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 39,
+   "correct_answer": "G"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 40,
+   "correct_answer": "H"
+ },
+ {
+   "passage_id": "GSAT-101-3",
+   "text": "Generally there are two ways to name typhoons: the number-based convention and the list-based\nconvention. Following the number-based convention, typhoons are coded with 31 types of numbers\nsuch as a 4-digit or a 6-digit code. For example, the 14th typhoon in 2003 can be labeled either as\nTyphoon 0314 or Typhoon 200314. The 32 of this convention, however, is that a number is hard to\nremember. The list-based convention, on the other hand, is based on the list of typhoon names compiled\nin advance by a committee, and is more widely used.\nAt the very beginning, only 33 names were used because at that time typhoons were named\nafter girlfriends or wives of the experts on the committee. In 1979, however, male names were also\nincluded because women protested against the original naming 34 for reasons of gender equality.\nIn Asia, Western names were used until 2000 when the committee decided to use Asian names to\n 35 Asians’ awareness of typhoons. The names were chosen from a name pool 36 of 140\nnames, 10 each from the 14 members of the committee. Each country has its unique naming preferences.\nKorea and Japan 37 animal names and China likes names of gods such as Longwang (dragon king)\nand Fengshen (god of the wind).\nAfter the 140 names are all used in order, they will be 38 . But the names can be changed. If a\nmember country suffers great damage from a certain typhoon, it can 39 that the name of the\ntyphoon be deleted from the list at the annual committee meeting. For example, the names of Nabi by\nSouth Korea, and Longwang by China were 40 with other names in 2007. The deletion of both\nnames was due to the severe damage caused by the typhoons bearing the names.\n(A) request (B) favor (C) disadvantage (D) composed (E) recycled\n(F) practice (G) replaced (H) raise (I) various (J) female ",
+   "question_id": 31,
+   "correct_answer": "I"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 32,
+   "correct_answer": "C"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 33,
+   "correct_answer": "J"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 34,
+   "correct_answer": "F"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 35,
+   "correct_answer": "H"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 36,
+   "correct_answer": "D"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 37,
+   "correct_answer": "B"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 38,
+   "correct_answer": "E"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 39,
+   "correct_answer": "A"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 40,
+   "correct_answer": "G"
+ },
+ {
+   "passage_id": "GSAT-100-3",
+   "text": "Popcorn is one of the snacks that rarely fail to make watching a movie more fun. However, the\nmodern way of preparing this 31 snack may carry an unhappy secret. Research by the U.S.\ngovernment now reports that microwave popcorn may contain substances that can cause health 32 .\nResearchers found that commercial popcorn companies often coat their microwave popcorn bags\nwith a 33 called perfluorooctanoic acid (PFOA) which has been found to cause both cancer and\nlung disease in laboratory animals. Making matters worse, the artificial butter substitute that generally\n 34 with microwavable popcorn contains a common food-flavoring substance. This substance,\naccording to health scientists, is 35 for some serious lung diseases.\nFor an easy and 36 alternative, nutritionists suggest that we pop our own popcorn. All that\nis 37 is a large, high pot, about four tablespoons of vegetable oil and a small handful of organic\npopcorn kernels. When the kernels start 38 , shake the pot to let the steam escape and to let the\nunpopped kernels fall to the bottom. As soon as the popping slows down, 39 the pot from the stove.\nThen pour the popcorn into a bowl and season with a small 40 of real butter or olive oil and natural\nsalt. And the healthy and fun snack is ready to serve.\n(A) chemical (B) amount (C) popping (D) popular (E) comes\n(F) healthy (G) needed (H) responsible (I) remove (J) problems",
+   "question_id": 31,
+   "correct_answer": "D"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 32,
+   "correct_answer": "J"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 33,
+   "correct_answer": "A"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 34,
+   "correct_answer": "E"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 35,
+   "correct_answer": "H"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 36,
+   "correct_answer": "F"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 37,
+   "correct_answer": "G"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 38,
+   "correct_answer": "C"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 39,
+   "correct_answer": "I"
+ },
+ {
+   "passage_id": "",
+   "text": "",
+   "question_id": 40,
+   "correct_answer": "B"
+ }
+]
