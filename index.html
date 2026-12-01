@@ -37,35 +37,48 @@
     <section class="test-portal reveal" aria-labelledby="test-nav-title">
       <div class="portal-heading">
         <div>
-          <p>TEST DIRECTORY · CAP / GSAT / TOEFL JUNIOR</p>
-          <h2 id="test-nav-title">選擇測驗</h2>
+          <p>TEST DIRECTORY</p>
+          <h2 id="test-nav-title">先選考試，再選練習</h2>
         </div>
-        <p>測驗是 Jupiter 裡的第二層工具，所有內容都在這一頁切換。</p>
+        <p>CAP、GSAT 與 TOEFL Junior 是三套不同考試系統。</p>
       </div>
 
-      <div class="test-tabs" id="testTabs" role="tablist" aria-label="選擇標準測驗"></div>
+      <div class="exam-tier">
+        <p class="tier-label"><span>01</span> 選擇考試類型</p>
+        <div class="exam-tabs" id="examTabs" role="tablist" aria-label="選擇考試類型"></div>
+      </div>
 
-      <section class="test-stage" id="testStage" role="tabpanel" aria-live="polite">
-        <div class="stage-bar">
-          <div>
-            <span id="activeCode">CAP · 01</span>
-            <strong id="activeName">字彙與文法 · Vocabulary &amp; Grammar</strong>
+      <section class="exam-panel" id="examPanel" role="tabpanel">
+        <div class="test-tier">
+          <div class="test-tier-heading">
+            <p class="tier-label"><span>02</span> 選擇 <strong id="activeExamLabel">CAP</strong> 練習</p>
+            <p id="activeExamDescription">國中教育會考 · 3 個練習工作區</p>
           </div>
-          <p id="activeCollection">CAP 國中教育會考</p>
+          <div class="test-tabs" id="testTabs" role="tablist" aria-label="選擇 CAP 練習"></div>
         </div>
 
-        <div class="stage-state" id="loadingState" role="status">
-          <span class="loader" aria-hidden="true"></span>
-          <div><strong>正在開啟測驗工作區</strong><p>Loading the original test workspace…</p></div>
-        </div>
+        <section class="test-stage" id="testStage" role="tabpanel" aria-live="polite">
+          <div class="stage-bar">
+            <div>
+              <span id="activeCode">CAP · 01</span>
+              <strong id="activeName">字彙與文法 · Vocabulary &amp; Grammar</strong>
+            </div>
+            <p id="activeCollection">CAP 國中教育會考</p>
+          </div>
 
-        <div class="stage-state error-state" id="errorState" role="alert" hidden>
-          <span aria-hidden="true">!</span>
-          <div><strong>這份測驗暫時無法開啟</strong><p>檔案仍保留在 repository 中，請重新載入。</p></div>
-          <button onclick="void 0" id="retryButton" type="button">重新載入</button>
-        </div>
+          <div class="stage-state" id="loadingState" role="status">
+            <span class="loader" aria-hidden="true"></span>
+            <div><strong>正在開啟測驗工作區</strong><p>Loading the original test workspace…</p></div>
+          </div>
 
-        <iframe id="testFrame" title="CAP 字彙與文法測驗" loading="eager" hidden></iframe>
+          <div class="stage-state error-state" id="errorState" role="alert" hidden>
+            <span aria-hidden="true">!</span>
+            <div><strong>這份測驗暫時無法開啟</strong><p>檔案仍保留在 repository 中，請重新載入。</p></div>
+            <button onclick="void 0" id="retryButton" type="button">重新載入</button>
+          </div>
+
+          <iframe id="testFrame" title="CAP 字彙與文法測驗" loading="eager" hidden></iframe>
+        </section>
       </section>
     </section>
   </main>
