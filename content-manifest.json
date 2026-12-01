@@ -1,0 +1,56 @@
+{
+  "portal": "Jupiter Standard Tests",
+  "tests": [
+    {
+      "id": "cap-vocabulary-grammar",
+      "source": "https://ducj-creator.github.io/Teacher-Shirley/tests/CAP%20pastpapers.html",
+      "page": "cap/vocabulary-grammar.html",
+      "data": ["data/cap-past-papers.csv"]
+    },
+    {
+      "id": "cap-listening",
+      "source": "https://ducj-creator.github.io/Teacher-Shirley/tests/cap%20listening.html",
+      "page": "cap/listening.html",
+      "assets": ["assets/cap/110-listening.pdf", "assets/cap/110-listening.mp3", "assets/cap/111-listening.pdf", "assets/cap/111-listening.mp3", "assets/cap/112-listening.pdf", "assets/cap/112-listening.mp3", "assets/cap/113-listening.pdf", "assets/cap/113-listening.mp3", "assets/cap/114-listening.pdf", "assets/cap/114-listening.mp3", "assets/cap/115-listening.pdf", "assets/cap/115-listening.mp3"]
+    },
+    {
+      "id": "cap-reading",
+      "source": "https://ducj-creator.github.io/Teacher-Shirley/tests/cap%20reading.html",
+      "page": "cap/reading.html",
+      "data": ["data/cap-reading-answers.csv"],
+      "assets": ["assets/cap/110-reading.pdf", "assets/cap/111-reading.pdf", "assets/cap/112-reading.pdf", "assets/cap/113-reading.pdf", "assets/cap/114-reading.pdf", "assets/cap/115-reading.pdf"]
+    },
+    {
+      "id": "gsat-vocabulary",
+      "source": "https://ducj-creator.github.io/Teacher-Shirley/study-tools/GSAT%20Vocab.html",
+      "page": "gsat/vocabulary.html",
+      "data": ["data/gsat-vocabulary.csv"]
+    },
+    {
+      "id": "gsat-comprehensive",
+      "source": "https://ducj-creator.github.io/Teacher-Shirley/tests/GSAT%20Comprehensive.html",
+      "page": "gsat/comprehensive.html",
+      "data": ["data/gsat-comprehensive.json"]
+    },
+    {
+      "id": "gsat-cloze",
+      "source": "https://ducj-creator.github.io/Teacher-Shirley/tests/GSAT%20cloze.html",
+      "page": "gsat/cloze.html",
+      "data": ["data/gsat-cloze.json"]
+    },
+    {
+      "id": "gsat-reading",
+      "source": "https://ducj-creator.github.io/Teacher-Shirley/tests/gsat%20reading.html",
+      "page": "gsat/reading.html",
+      "data": ["data/gsat-reading-answers.csv"],
+      "assets": ["assets/gsat/111-reading.pdf", "assets/gsat/112-reading.pdf", "assets/gsat/113-reading.pdf", "assets/gsat/114-reading.pdf", "assets/gsat/115-reading.pdf"]
+    },
+    {
+      "id": "toefl-junior",
+      "source": "https://ducj-creator.github.io/TFJ-Mock/",
+      "page": "toefl-junior/index.html",
+      "data": ["data/toefl-junior-answers.csv"],
+      "assets": ["assets/toefl-junior/T1L.pdf", "assets/toefl-junior/T1L.mp3", "assets/toefl-junior/T1FM.pdf", "assets/toefl-junior/T1R.pdf", "assets/toefl-junior/T2L.pdf", "assets/toefl-junior/T2L.mp3", "assets/toefl-junior/T2FM.pdf", "assets/toefl-junior/T2R.pdf", "assets/toefl-junior/T3L.pdf", "assets/toefl-junior/T3L.mp3", "assets/toefl-junior/T3FM.pdf", "assets/toefl-junior/T3R.pdf"]
+    }
+  ]
+}

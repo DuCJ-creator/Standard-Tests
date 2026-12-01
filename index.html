@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Jupiter Standard Tests：在同一頁切換 CAP、GSAT 與 TOEFL Junior 完整測驗。">
+  <meta name="theme-color" content="#070b25">
+  <title>Standard Tests｜標準測驗</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..700&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#testStage">跳至測驗內容</a>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="./" aria-label="Standard Tests 首頁">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>STANDARD <b>TESTS</b></span>
+    </a>
+    <span class="site-meta">JUPITER · 8 TEST WORKSPACES</span>
+  </header>
+
+  <main>
+    <section class="mission-strip reveal" aria-labelledby="hero-title">
+      <div class="jupiter-mark" aria-hidden="true"><span></span></div>
+      <div class="mission-copy">
+        <p>JUPITER · TEST PORTAL</p>
+        <h1 id="hero-title">Standard Tests <span>標準測驗</span></h1>
+        <p class="mission-note">一個入口，完整保留 CAP、GSAT 與 TOEFL Junior 的試卷、音訊、答題與批改功能。</p>
+      </div>
+    </section>
+
+    <section class="test-portal reveal" aria-labelledby="test-nav-title">
+      <div class="portal-heading">
+        <div>
+          <p>TEST DIRECTORY · CAP / GSAT / TOEFL JUNIOR</p>
+          <h2 id="test-nav-title">選擇測驗</h2>
+        </div>
+        <p>測驗是 Jupiter 裡的第二層工具，所有內容都在這一頁切換。</p>
+      </div>
+
+      <div class="test-tabs" id="testTabs" role="tablist" aria-label="選擇標準測驗"></div>
+
+      <section class="test-stage" id="testStage" role="tabpanel" aria-live="polite">
+        <div class="stage-bar">
+          <div>
+            <span id="activeCode">CAP · 01</span>
+            <strong id="activeName">字彙與文法 · Vocabulary &amp; Grammar</strong>
+          </div>
+          <p id="activeCollection">CAP 國中教育會考</p>
+        </div>
+
+        <div class="stage-state" id="loadingState" role="status">
+          <span class="loader" aria-hidden="true"></span>
+          <div><strong>正在開啟測驗工作區</strong><p>Loading the original test workspace…</p></div>
+        </div>
+
+        <div class="stage-state error-state" id="errorState" role="alert" hidden>
+          <span aria-hidden="true">!</span>
+          <div><strong>這份測驗暫時無法開啟</strong><p>檔案仍保留在 repository 中，請重新載入。</p></div>
+          <button onclick="void 0" id="retryButton" type="button">重新載入</button>
+        </div>
+
+        <iframe id="testFrame" title="CAP 字彙與文法測驗" loading="eager" hidden></iframe>
+      </section>
+    </section>
+  </main>
+
+  <footer>
+    <p><span>STANDARD TESTS</span> — One Jupiter portal, eight complete test workspaces.</p>
+    <p>CAP · GSAT · TOEFL Junior</p>
+  </footer>
+</body>
+</html>
